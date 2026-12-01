@@ -36,7 +36,7 @@ multi_task_tool_sample_test = pd.read_csv("multi_task_tool_sample_test.csv")
 
 
 
-with st.expander("View Sample Train Data"):
+with st.expander("View Sample Train Data. Class Lables: Island,ToolType; Regression Label: Price"):
     st.info("chose rows from below selection box to test model")
     st.dataframe(multi_task_tool_sample_train, hide_index=True, use_container_width=True)
 
