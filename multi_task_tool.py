@@ -15,7 +15,7 @@ def get_model_cls(m_name):
     return load_model_cls(m_name)
 
 model_island = get_model_cls("multi_task_tool_model_island")
-model_tooltype = get_model_cls("multi_task_tool_model__tooltype")
+model_tooltype = get_model_cls("multi_task_tool_model_tooltype")
 
 
 @st.cache_resource
@@ -24,7 +24,7 @@ def get_model_rgr(m_name):
     # multi_task_tool
     return load_model_rgr(m_name)
     
-model_price = get_model_rgr("multi_task_tool_model__price")    
+model_price = get_model_rgr("multi_task_tool_model_price")    
 
 st.title("🏥 Multi-Task Tool Prediction Dashboard")
 #st.link_button("Go to kaggle completion page", "https://www.kaggle.com/competitions/prediksi-biaya-operasional-cabang-odp-b-2-2026")
