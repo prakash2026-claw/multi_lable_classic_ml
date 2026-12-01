@@ -111,7 +111,12 @@ if submit_button:
         
         # Display the result to the user
         st.success("### Prediction Complete!")
-        st.metric(label="Multi-Task Tool Result", value=f"Island: {prediction_label_island}, ToolType: {prediction_label_tooltype}, Price: {prediction_label_price}")
+        # st.metric(label="Multi-Task Tool Result", value=f"Island: {prediction_label_island}, ToolType: {prediction_label_tooltype}, Price: {prediction_label_price}")
+        st.info(label="Multi-Task Tool Results")
+        st.metric(label="Island", value=prediction_label_island)
+        st.metric(label="ToolType", value=prediction_label_tooltype)
+        st.metric(label="Price", value=prediction_label_price)
+        
         # st.metric(label="Risk Status Result", value=f"Class: {prediction_label}")
         # st.metric(label="Prediction Confidence Scores", value=f"Class 0 Score:{prediction_score_0}, Class 1 Score:{prediction_score_1}")
         st.info("Few useful plots for Island label:")
