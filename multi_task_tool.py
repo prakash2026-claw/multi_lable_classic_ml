@@ -117,12 +117,12 @@ if submit_button:
         st.info("Few useful plots for Island label:")
         st.image("multi_task_tool_feature_island.png")
         st.image("multi_task_tool_error_island.png")
-        st.image("multi_task_tool_class_reprot_island.png")
+        # st.image("multi_task_tool_class_reprot_island.png")
         
         st.info("Few useful plots for TooType label:")
         st.image("multi_task_tool_feature_tooltype.png")
         st.image("multi_task_tool_error_tooltype.png")
-        st.image("multi_task_tool_class_reprot_tooltype.png")
+        # st.image("multi_task_tool_class_reprot_tooltype.png")
         
         st.info("Few useful plots for Price label:")
         st.image("multi_task_tool_feature_price.png")
