@@ -1,0 +1,21 @@
+Id,Island,ToolType,Company,Weight,Dimensions_X,Dimensions_Y,Dimensions_Z,Power,Torque,Battery_Capacity,Battery_Voltage,Battery_Type,Speed_Count,Reverse,Ergonomics,Durability,Reliability,Material,Color,Country,Store_X,Store_Y,Price
+13978,Electronics,Drill,DeWalt,6.67,40.0,42.4,22.9,1993.0,81.8,0,0,Ni-Cd,2,0,3.9,9.6,7.7,Aluminium,Yellow,USA,170,158,5422.0
+139406,Electronics,Router,Makita,2.69,3.9,17.4,7.5,486.0,12.7,3,24,Li-Ion,2,0,4.7,7.7,3.3,Plastic,Purple,Brazil,174,93,4176.0
+1113,Electronics,Planer,Milwaukee,5.02,18.0,8.0,9.2,657.0,38.7,2,0,,5,0,7.3,3.5,6.3,Rubber,Grey,UK,18,142,4988.0
+3305,Electronics,Drill,Makita,4.48,16.1,27.6,18.6,1195.0,51.0,4,18,,5,1,3.5,5.2,9.9,Aluminium,Red,USA,145,27,5905.0
+7990,Fasteners,Nuts,Stanley,1.52,14.4,14.6,5.7,0.0,0.0,0,0,,1,0,3.9,9.6,5.0,Ceramic,White,Taiwan,51,102,3707.0
+60473,Fasteners,Washers,Hillman,0.42,2.4,2.9,4.7,0.0,0.0,0,0,,1,0,3.7,6.4,7.8,Titanium,Purple,UK,56,162,3350.0
+45571,Garden,Spade,Stihl,1.37,11.2,8.4,8.9,0.0,0.0,0,0,,1,0,8.6,8.4,3.2,Carbon_Fiber,Yellow,France,129,59,3909.0
+113235,Garden,Trimmer,Black+Decker,2.74,9.0,18.3,6.6,549.0,33.2,8,24,Li-Ion,4,1,4.7,7.9,8.7,Aluminium,Yellow,Poland,180,111,7058.0
+65287,Hand_Tools,Crowbar,Klein,3.15,22.4,23.5,15.8,0.0,0.0,0,0,,1,0,7.1,7.7,9.7,Steel,Grey,Brazil,129,166,3934.0
+139372,Hand_Tools,Pliers,Stanley,1.28,4.1,4.1,7.3,0.0,0.0,0,0,,1,0,5.1,9.9,3.7,Titanium,Green,Germany,24,145,4059.0
+31669,Hand_Tools,Crowbar,Channellock,3.06,17.8,9.0,13.1,0.0,0.0,0,0,,1,0,6.0,4.3,5.5,Steel,Red,France,49,151,3184.0
+30219,Hand_Tools,Pliers,Wiha,0.9,3.3,7.0,5.7,0.0,0.0,0,0,,1,0,5.4,3.7,9.0,Aluminium,Purple,UK,36,162,2819.0
+31332,Measuring,Protractor,Milwaukee,1.31,2.7,5.3,5.1,0.0,0.0,0,0,,1,0,4.5,3.7,8.7,Carbon_Fiber,Yellow,Russia,176,96,3147.0
+29945,Measuring,Caliper,Fluke,1.4,8.3,7.7,5.0,0.0,0.0,0,0,,1,0,8.3,9.4,8.0,Titanium,Grey,South Korea,4,4,4262.0
+109632,Painting,Paint_Roller,Graco,0.92,3.2,2.8,6.5,0.0,0.0,0,0,,1,0,8.2,3.5,9.9,Aluminium,White,UK,96,180,3072.0
+138739,Painting,Paint_Brush,Black+Decker,1.52,4.1,12.0,9.4,0.0,0.0,0,0,,1,0,7.7,4.8,6.3,Ceramic,Orange,UK,87,63,3236.0
+114255,Plumbing,Pipe_Cutter,Stanley,4.85,19.0,19.5,17.8,695.0,44.5,4,60,Li-Ion,1,1,5.6,8.1,7.0,Composite,Yellow,USA,82,72,6281.0
+109888,Plumbing,Pipe_Cutter,Lennox,4.6,27.7,25.2,14.9,1381.0,50.3,6,36,Li-Ion,4,1,7.3,4.1,4.8,Aluminium,Orange,Spain,59,119,5951.0
+104724,Safety,Dust_Mask,Honeywell,0.66,2.1,3.0,3.3,0.0,0.0,0,0,,1,0,5.2,8.8,6.0,Ceramic,Silver,Mexico,81,131,2433.0
+130454,Safety,Dust_Mask,Pyramex,1.42,7.0,13.6,4.4,0.0,0.0,0,0,,1,0,4.1,7.2,7.6,Titanium,Red,China,169,64,3213.0
